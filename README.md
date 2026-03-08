@@ -66,6 +66,7 @@
 - 🇬🇧 [LightHouse](https://developers.google.com/web/tools/lighthouse/)
 - 🇬🇧 [Wave](https://wave.webaim.org/)
 - 🇬🇧 [WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/)
+- 🇬🇧 [PageGuard](https://pageguard.org) - Free website accessibility checker. Automated WCAG 2.1 AA compliance scan with ADA Title II compliance record. No signup required.
 
 #### Libraries (Bibliothèques)
 - 🇬🇧 [axe-core](https://github.com/dequelabs/axe-core#axe-core)
