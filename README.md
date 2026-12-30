@@ -66,6 +66,7 @@
 - 🇬🇧 [LightHouse](https://developers.google.com/web/tools/lighthouse/)
 - 🇬🇧 [Wave](https://wave.webaim.org/)
 - 🇬🇧 [WCAG-EM Report Tool](https://www.w3.org/WAI/eval/report-tool/)
+- 🇬🇧 [Site Access Check, accessibility statement generator](https://siteaccesscheck.com/en/accessibility-statement-generator)
 
 #### Libraries (Bibliothèques)
 - 🇬🇧 [axe-core](https://github.com/dequelabs/axe-core#axe-core)
